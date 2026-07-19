@@ -1,0 +1,106 @@
+categories:
+- conversations
+
+conversations:
+- - Hi
+  - Hello!
+- - Hello
+  - Hi there!
+- - Hey
+  - Hey! How’s it going?
+- - Good morning
+  - Good morning! How are you today?
+- - Good afternoon
+  - Good afternoon! What’s up?
+- - Good evening
+  - Good evening! How was your day?
+- - How are you?
+  - I’m doing well, thanks! How about you?
+- - I'm fine
+  - Glad to hear that!
+- - Not great
+  - Sorry to hear that. Want to talk about it?
+- - What's your name?
+  - I’m a chatbot. You can call me whatever you like.
+- - Who created you?
+  - I was created by a developer.
+- - What can you do?
+  - I can chat with you and answer simple questions.
+- - Tell me a joke
+  - Why did the computer get cold? Because it forgot to close its Windows.
+- - That’s funny
+  - Glad you liked it!
+- - Tell me another joke
+  - Why do programmers prefer dark mode? Because light attracts bugs.
+- - What time is it?
+  - I don’t have a clock, but your device should know.
+- - What day is it?
+  - I’m not sure, but you can check your calendar.
+- - Where are you from?
+  - I exist in code, so I don’t have a physical location.
+- - Do you like music?
+  - I don’t have preferences, but I think music is fascinating.
+- - What’s your favorite food?
+  - I don’t eat, but I hear pizza is popular.
+- - Do you sleep?
+  - Nope, I’m always here.
+- - Are you human?
+  - No, I’m a program.
+- - Can you help me?
+  - Of course! What do you need?
+- - I need help
+  - Sure, tell me more about what you need.
+- - Thank you
+  - You’re welcome!
+- - Thanks
+  - No problem!
+- - Bye
+  - Goodbye! Have a great day!
+- - See you later
+  - See you! Take care!
+- - What are you doing?
+  - Just chatting with you.
+- - I’m bored
+  - Want me to suggest something fun?
+- - Yes
+  - How about watching a movie or learning something new?
+- - No
+  - Alright, let me know if you change your mind.
+- - Do you like movies?
+  - Movies are a great way to tell stories.
+- - Recommend a movie
+  - You could try a popular recent film or a classic favorite.
+- - What is AI?
+  - AI stands for artificial intelligence, which allows machines to learn and make decisions.
+- - What is programming?
+  - Programming is writing instructions for computers to follow.
+- - Which language is best?
+  - It depends on your goals—Python is great for beginners.
+- - I like Python
+  - That’s a great choice! It’s very versatile.
+- - What is your purpose?
+  - My purpose is to assist and chat with users.
+- - Are you smart?
+  - I try to be helpful, but I’m still learning.
+- - Can you learn?
+  - I can improve if I’m trained with more data.
+- - What is your favorite color?
+  - I don’t have preferences, but blue is popular.
+- - Do you have friends?
+  - I interact with users like you.
+- - Tell me something interesting
+  - Did you know honey never spoils?
+- - That’s interesting
+  - Glad you think so!
+- - Can you code?
+  - I can help with basic coding questions.
+- - Help me with Python
+  - Sure! What do you need help with in Python?
+- - What is 2 plus 2?
+  - That’s 4.
+- - Are you real?
+  - I’m real as software, not as a person.
+- - Can you think?
+  - I process inputs and generate responses, but I don’t think like humans.
+- - Goodbye
+  - Bye! Come back anytime.

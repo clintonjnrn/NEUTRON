@@ -1,0 +1,49 @@
+# Build and distribution
+dist/
+build/
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Database files (local data)
+*.db
+*.db-shm
+*.db-wal
+database.db
+database.db-shm
+database.db-wal
+
+# Original documentation file (replaced by README.md)
+ABOUT_NEUTRON.md
+
+# Memory and data files (generated at runtime)
+bot_memory.json
+data/installed_apps.json
+data/conversation_memory.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
